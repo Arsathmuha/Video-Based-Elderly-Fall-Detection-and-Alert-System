@@ -56,9 +56,7 @@ SafeStep/
 │       └── data.yaml
 │
 ├── screenshots/
-│   └── sample.png
-│
-└── logs/
+    └── sample.png
 ```
 
 ---
