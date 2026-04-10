@@ -1,0 +1,9 @@
+# SafeStep - Fall Detection Dataset Configuration
+# Dataset format: YOLOv8 Object Detection
+# Classes: 0 = fall, 1 = notfall
+
+train: images/train
+val: images/val
+
+nc: 2
+names: ['fall', 'notfall']

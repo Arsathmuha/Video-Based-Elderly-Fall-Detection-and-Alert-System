@@ -1,0 +1,13 @@
+# SafeStep - Required Python Packages
+# Install with: pip install -r requirements.txt
+
+ultralytics>=8.0.0      # YOLOv8 framework (includes PyTorch)
+opencv-python>=4.8.0    # Computer vision / webcam
+numpy>=1.24.0           # Numerical operations (installed with above)
+
+# ── Phase 2: Posture detection ──
+mediapipe>=0.10.0       # Pose estimation (MediaPipe)
+
+# ── Phase 5: Dashboard ──
+streamlit>=1.30.0       # Web dashboard frontend
+pandas>=2.0.0           # For reading log CSVs
