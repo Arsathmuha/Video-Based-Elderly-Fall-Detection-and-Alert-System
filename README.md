@@ -66,7 +66,7 @@ SafeStep/
 ### 1. Clone the repository
 
 ```
-git clone https://github.com/your-username/SafeStep.git
+git clone https://github.com/Arsathmuha/Video-Based-Elderly-Fall-Detection-and-Alert-System.git
 cd SafeStep
 ```
 
@@ -147,7 +147,6 @@ The best-performing model was selected for deployment in SafeStep.
 * Event logs
 * Alert screenshots
 
-*(Add your screenshots here)*
 
 ---
 
